@@ -6,24 +6,27 @@
 
 	\item Conductor sizing - 310.15 {\newline} {\indent}
 	      18 gauge wire was used in the panel according with table 310.15(B)(16).
-	      This decision was based on an  expected expected maximum current
+	      This decision was based on an expected maximum current
 	      draw of 0.982A for this control system.
 	      And is well under the maximum 14A that 18 gauge wire is allowed.
 	      % 0.9(power supply)+16m(PLC)+16m(inputs)+10m(outputs)+40m(both lights)=982mA
 
 	\item Ampacity factor - 210.19(A)(1) - 210.20(A) {\newline} {\indent}
-	      Because this system will be operated as a continuous load the
-	      ampacity of the conductors used is not less
-	      than the noncontinuous load plus 125 percent of the continuous load.
-	      The maximum allowable ampacity is 14A, while our load is 1.22A, which is well within range.
-	      % 0.9(power supply)+16m(PLC)+16m(inputs)+10m(outputs)+40m(both lights)=982mA
+	      Because this system will be operated as a continuous load, the
+	      conductors and overcurrent protection must be rated for 125 percent
+	      of the continuous load. Our load is 0.982A, so 125 percent is 1.23A.
+	      The maximum allowable ampacity is 14A, which is well within range.
 
-	\item Fuse sizing - 240.6 {\newline} {\indent}
-	      Based on the max expected current draw of 0.982A and the NFPA
-	      paragraph listed we selected 1A fuses.
+	\item Fuse sizing - 240.6 and 210.20(A) {\newline} {\indent}
+	      The system is a continuous load, so the fuses must be sized at 125
+	      percent of the load: $0.982\text{A} \times 1.25 = 1.23\text{A}$.
+	      The next standard fuse size in 240.6(A) above this is 3A, so we
+	      selected 3A fuses. This is well below the 14A conductor limit.
 
-	\item Equipment grounding - 250.119 {\newline} {\indent}
-	      All grounding wires are green in compliance with the paragraph listed.
+	\item Equipment grounding - 250.119 and 250.122 {\newline} {\indent}
+	      All grounding wires are green in compliance with 250.119.
+	      The grounding conductors were sized according to Table 250.122, based
+	      on the rating of the overcurrent device protecting the circuit.
 
 	\item Conductor location use - 310.10(A) {\newline} {\indent}
 	      All wires selected for this system are of type THHN. This wire is
@@ -31,15 +34,29 @@
 	      our panel will operate.
 
 	\item Adjustable-speed drive systems - 430.120 to 430.131 (Article 430, Part X) {\newline} {\indent}
-	      Because the VFD controls the motor’s speed, this is the part of the code that covers it. The VFD was installed following these requirements as relevant.
+	      Because the VFD controls the motor’s speed, this is the part of the code that covers it.
+	      The VFD was installed following these requirements as relevant.
 
 	\item VFD input conductor sizing - 430.122 {\newline} {\indent}
-	      The wires feeding the VFD must be rated for at least 125 percent of the VFD’s rated input current. The conductors used are well above that minimum at 18AWG, which
-	      is good for 14A.
+	      The wires feeding the VFD must be rated for at least 125 percent of
+	      the VFD's rated input current. The VFD is rated for 4.8A input, so the
+	      minimum required rating is 6.0A. The 18AWG conductors used are good for
+	      14A, which is above that minimum.
 
 	\item Motor overload protection - 430.32 and 430.124  {\newline} {\indent}
-	      The motor is protected by a thermal overload relay.
+	      The motor draws 1.2A at full load, based on its datasheet. It is
+	      protected by a thermal overload relay set to trip at no more than
+	      115 percent of that current, which is 1.38A, as required by 430.32.
+	      If the motor overloads, the relay opens and shuts off the motor.
 
 	\item Disconnecting means - 430.102 and 430.128 {\newline} {\indent}
-	      The VFD and motor need a disconnect that can be locked open. The lockout/tagout panel serves this purpose.
+	      The VFD and motor need a disconnect that can be locked open. The
+	      lockout/tagout panel locks out the 120VAC control power, not the 208VAC
+	      motor power. With the control power off, the contactor cannot close,
+	      so the 208VAC power cannot reach the VFD and motor.
 \end{itemize}
+
+
+
+
+
