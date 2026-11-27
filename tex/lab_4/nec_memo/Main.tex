@@ -1,0 +1,129 @@
+\documentclass[hidelinks, letterpaper,11pt,headheight=10mm]{texMemo}
+
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{color}
+\usepackage{hyperref}
+\usepackage{float}
+\usepackage{indentfirst}
+\usepackage{booktabs, multirow} % for borders and merged ranges
+\usepackage{soul}% for underlines
+\usepackage{xcolor,colortbl} % for cell colors
+\usepackage{changepage,threeparttable} % for wide tables
+\usepackage{siunitx}
+\usepackage{amsmath}
+
+% Define PSU official colors
+% https://www.rri.pdx.edu/files/758/psu_identity_standardscolors.pdf
+\definecolor{PSUgreen}{RGB}{106,127,16}
+\definecolor{PSUltgreen}{RGB}{168,180,0}
+\definecolor{PSUblue}{RGB}{0,117,154}
+\definecolor{PSUltblue}{RGB}{161,216,224}
+\definecolor{PSUgray}{RGB}{71,67,52}
+\definecolor{PSUBrown}{RGB}{96,53,29}
+\definecolor{PSUsienna}{RGB}{163,63,31}
+\definecolor{PSUred}{RGB}{210,73,42}
+\definecolor{PSUorange}{RGB}{220,155,50}
+\definecolor{PSUyellow}{RGB}{230,220,143}
+\definecolor{PSUtan}{RGB}{232,221,162}
+\definecolor{PSUpurple}{RGB}{101,3,96}
+
+%----------------------------------------------------------------------------------------
+%    To:/From:
+%----------------------------------------------------------------------------------------
+
+\memoto{Jeff Dinsmore, Bob Bass}
+\memofrom{William Jeffreys, Greyland Miller, Rodney Downer}
+\memosubject{Relevant NEC Sections}
+\memodate{2026-11-20}
+\geometry{headheight=60pt, headsep=15pt, includehead}
+\setlength{\parindent}{2em} % Increases the first-line indent to 2em
+% (or use 2cm, 20pt, etc.)
+
+\begin{document}
+\pagenumbering{arabic}
+
+%----------------------------------------------------------------------------------------
+%    Header
+%----------------------------------------------------------------------------------------
+\pagestyle{fancy}
+
+\fancyhead[L]{\footnotesize\textcolor{PSUgray}{Department of
+		Electrical \& Computer Engineering \\1900 SW 4th Ave, suite 160
+		\\ Portland, OR 97201}}
+\fancyhead[R]{\includegraphics[width=3in]{psulogo_horiz.png}}
+\headrule{\hrule}{\color{PSUgreen}\hrule}{}{}
+\renewcommand{\headrulewidth}{0.4pt}
+
+%----------------------------------------------------------------------------------------
+%    Footer
+%----------------------------------------------------------------------------------------
+\footrule{\hrule}{\color{PSUgreen}\hrule}{}{}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancyfoot[L]{\footnotesize\color{PSUgray}\sffamily
+	\href{https://www.pdx.edu/electrical-computer-engineering/power-engineering-focus}{Power
+		Engineering Laboratory} \textbullet\ Fourth Avenue Building, 1900 SW
+	4$^{th}$ Ave, suite 25-00, Portland, OR 97201}%\fancyfoot[C]{~}
+\fancyfoot[R]{\footnotesize~\newline\color{PSUgray}\sffamily\thepage}
+
+\maketitle
+
+\section{Introduction}
+We researched several sections of the National Electrical Code (NEC) that we felt an electrical contractor should be familiar with when designing the electrical system of a residential home.
+
+\section{Relevant NEC Sections}
+\subsection{NEC 210.70(A) – Lighting and Switches}
+This section of the NEC goes over the requirements for lighting and switches within a residential home. At least one wall switch-controlled lighting outlet is generally required in each habitable room, kitchen, and bathroom. There are also requirements for lighting in areas such as garages, stairways, hallways, and exterior entrances.
+This section is important for an electrical contractor to understand when determining where lighting and switches need to be installed throughout a home. This is especially important in areas such as stairways where a lack of lighting could become a safety hazard.
+
+\subsection{NEC 210.52(A) – Receptacles}
+This section goes over the requirements for the placement of receptacles throughout the general living areas of a residential home. Receptacles must be placed so that no point along a qualifying wall space is more than 6 ft from a receptacle. This means that there should generally be no more than 12 ft between receptacles. This also applies to wall spaces that are 2 ft or greater in width.
+Having receptacles spaced throughout a room reduces the need for extension cords and allows the homeowner to have reasonable access to electricity regardless of where they place their electrical equipment.
+
+\subsection{NEC 240.4(D) – Overcurrent Protection of Small Conductors}
+This section was included because of its relevance to the sizing of circuit breakers for residential branch circuits. The NEC limits the size of the overcurrent protective device that can be used for certain smaller conductors.
+If a circuit breaker is sized too large for the conductor, more current may flow through the conductor than it is designed to safely handle without the circuit breaker tripping. This could cause the conductor to overheat and potentially cause an electrical fire.
+
+\subsection{NEC 210.19(A) – Branch-Circuit Conductor Sizing}
+This section goes over how conductors are sized based on the electrical loads that will be connected to them. When sizing a conductor, consideration needs to be made as to whether the load is continuous or noncontinuous.
+A conductor supplying both types of loads generally needs to be rated for 100% of the noncontinuous load and 125% of the continuous load. A continuous load is a load where the maximum current is expected to continue for three hours or more. It is important for an electrical contractor to understand the difference between these types of loads to ensure that the conductors are properly sized for the equipment that will be connected to them.
+
+\subsection{NEC Table 310.15(B)(16) – Conductor Ampacity}
+This table is used to determine the allowable ampacity of conductors based on their size, material, and temperature rating. Other factors, such as the ambient temperature, terminal temperature ratings, and the number of current-carrying conductors, also need to be considered when determining the appropriate wire size.
+This table should be used along with NEC 240.4(D). Although a conductor may have a higher allowable ampacity according to the table, it does not necessarily mean that a circuit breaker can be sized to that ampacity. Both sections are important when determining the appropriate conductor and circuit breaker sizes for the electrical loads within a home.
+
+\subsection{NEC Article 220 – Electrical Load Calculations}
+Article 220 goes over how electrical loads are calculated when designing branch circuits, feeders, and electrical services. When designing the electrical system of a residential home, loads such as lighting, receptacles, kitchen appliances, heating, and air conditioning all need to be accounted for.
+However, it is unlikely that every electrical load within a home will be operating at its maximum rated power at the same time. The NEC accounts for this through the use of demand factors when calculating the total load of a home. Section 220.82 also provides an optional method for calculating the electrical demand of a residential dwelling. These calculations can then be used to determine the required size of the electrical service supplying the home.
+
+\subsection{NEC 230.42 and 230.79(C) – Residential Service Sizing}
+Section 230.42 goes over the ampacity requirements for service-entrance conductors. These conductors need to be sized based on the calculated electrical load of the home.
+Section 230.79(C) states that the service disconnect for a one-family dwelling must be rated for a minimum of 100 A. However, depending on the size of the home and the electrical equipment being used, a larger electrical service may be required.
+
+\subsection{NEC 310.15(B)(7) – Residential Service and Feeder Conductors}
+This section allows for different conductor sizing requirements for qualifying 120/240 V single-phase residential services and feeders rated between 100 A and 400 A. Conductors supplying the entire load associated with a dwelling are permitted to have an ampacity of no less than 83% of the applicable service or feeder rating.
+
+\subsection{NEC 210.8(A) – Ground-Fault Circuit Interrupters (GFCI)}
+This section goes over the locations within a residential home where GFCI protection is required. Some of these locations include bathrooms, garages, kitchen countertops, laundry areas, and outdoor receptacles.
+A GFCI monitors the current leaving and returning to the source. Under normal operating conditions, these currents should be equal. If a difference in current is detected that exceeds the trip threshold of the device, it will open the circuit.
+
+\subsection{NEC 210.12(A) – Arc-Fault Circuit Interrupters (AFCI)}
+Similar to GFCI protection, the NEC also requires AFCI protection for certain branch circuits throughout a residential home. These include specified 120 V, 15 A and 20 A circuits supplying areas such as bedrooms, living rooms, kitchens, and hallways.
+An AFCI is designed to detect electrical arcing that could occur from damaged conductors, loose electrical connections, or damaged insulation. Although there may not be enough current present to trip a standard circuit breaker, the arcing could still generate enough heat to cause a fire. While the main purpose of a GFCI is to protect personnel from electrical shock, the main purpose of an AFCI is to reduce the risk of electrical fires.
+
+\subsection{NEC 210.11(C) – Required Residential Branch Circuits}
+This section establishes requirements for certain branch circuits within a residential home. Some of these requirements include:
+Two 20 A small-appliance branch circuits for designated kitchen and dining-area receptacles.
+At least one 20 A branch circuit for laundry receptacles.
+At least one 20 A branch circuit for bathroom receptacles.
+These areas of a home typically have electrical appliances that consume more power than equipment found in other rooms. Having additional circuits supplying these areas helps distribute the electrical load and reduces the possibility of overloading a single branch circuit.
+
+\subsection{NEC 250.24 – Grounding and Bonding}
+This section goes over the grounding and bonding requirements for electrical services. In a typical residential electrical system, the neutral and equipment grounding conductors are bonded together at the service disconnect. After the service disconnect, the neutral and equipment grounding conductors are generally kept separate.
+One of the main purposes of bonding is to provide a low-impedance path for fault current to return to the source. This allows enough current to flow during a ground fault for the overcurrent protective device to operate and disconnect the circuit. Without proper grounding and bonding, exposed metal parts of electrical equipment could become energized during a fault without causing the circuit breaker to trip. This could create a serious electrical shock hazard.
+
+\section{Conclusion}
+Researching the NEC gave us an understanding of what needs to be considered when designing the electrical system of an actual residential home. Consideration needs to be made not only for the amount of power being consumed but also for how that power is being distributed throughout the home. This includes properly sizing conductors, selecting overcurrent protective devices, grounding and bonding equipment, and determining where receptacles and lighting need to be installed.
+Each of the NEC sections that we researched plays a role in ensuring that the electrical system can supply the electrical demands of a residential home while also protecting both the equipment and the people within the home.
+
+\end{document}
