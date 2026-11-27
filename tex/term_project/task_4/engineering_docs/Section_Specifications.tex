@@ -5,18 +5,21 @@
 
 	\item \emph{ Power shall be provided to the control circuits via
 		      appropriate \gls{plc} outputs.}\\
-	      \textbf{The power to the control circuits is provided via \gls{plc}
-		      24VDC outputs.}
+	      \textbf{The control circuits are powered at 120 VAC. The 120 VAC
+		      contactor coils (LC1D09G7) are driven directly by the outputs of
+		      the CLICK C0-08TA output module (17--240 VAC).}
 
 	\item \emph{ The \gls{plc} shall be powered by a 120 VAC source.}\\
 	      \textbf{The \gls{plc} is powered by a 120 VAC source.}
 
 	\item \emph{ The design shall be implemented using a CLICK \gls{plc}.}\\
-	      \textbf{The design is implemented using a CLICK \gls{plc}.}
+	      \textbf{The design is implemented using a CLICK C0-11ARE-D \gls{plc}
+		      with a C0-08NA input module and a C0-08TA output module.}
 
 	\item \emph{ The design shall be implemented using the CLICK
 		      Programming Software.}\\
-	      \textbf{The design is implemented using the CLICK Programming Software.}
+	      \textbf{The C0-11ARE-D \gls{plc} is programmed using the CLICK
+		      Programming Software.}
 
 	\item \emph{ Power to the \gls{plc} shall be protected by a
 		      lock-out/tag-out mechanism.}\\
@@ -25,11 +28,12 @@
 
 	\item \emph{ The \gls{plc} shall be protected on the 120 VAC side by an
 		      appropriately-rated fuse.}\\
-	      \textbf{
-		      The \gls{plc} is protected on the 120 VAC side by a 1A fuse. This
-		      decision is supported by
-		      a maximum current rating of 0.982A and \gls{nfpa} 70 (\gls{nec}) 240.6.
-	      }
+	      \textbf{The \gls{plc} is protected on the 120 VAC side by a 3A fuse.
+		      The maximum total current of the 120 VAC circuit is 0.982A.
+		      Because this is a continuous load, the fuse is sized at 125\% of
+		      that current (1.25 $\times$ 0.982A = 1.23A) and rounded up to the
+		      next standard rating of 3A, per \gls{nfpa} 70 (\gls{nec}) 210.20(A)
+		      and 240.6(A).}
 
 	\item \emph{ All components shall be mounted on a panel.}\\
 	      \textbf{All components are mounted on a panel.}
@@ -57,20 +61,23 @@
 			      \item One 22 mm blue button
 			      \item One three-phase contactor
 		      \end{itemize}}
-	      \textbf{Each switchgear within the substation is associated with
-		      one 22 mm red pilot light,
+	      \textbf{Each switchgear is associated with one 22 mm red pilot light,
 		      one 22 mm green pilot light, one 22 mm blue button, and one
-		      three-phase contactor.}
+		      three-phase contactor (LC1D09G7). The pilot lights are 120 VAC and
+		      are wired directly to the 120 VAC source, with the neutral return
+		      completed through the contactor's auxiliary contact (LAD8N11).
+		      The auxiliary contact is also wired to an input on the C0-08NA
+		      input module. The blue button is wired to an input on the C0-08NA
+		      input module, and the contactor coil is driven by an output on the
+		      C0-08TA output module.}
 
 	\item \emph{ Each three-phase contactor shall be sized to handle
 		      the rated system voltage and the full-load current demanded by
 		      downstream assets.}\\
-	      \textbf{Each three-phase contactor is sized to handle the rated
-		      system voltage of 120V
-		      and the full-load current demanded by its downstream assets.
-		      The selected contactors are rated
-		      for 25A, which exceeds the calculated
-		      full-load current of 1.4A.}
+	      \textbf{Each LC1D09G7 contactor is sized to handle the rated system
+		      voltage of 208V and the full-load current demanded by its
+		      downstream assets. The contactors are rated for 9A (AC-3), which
+		      exceeds the calculated full-load current of 1.4A.}
 
 	\item \emph{ When switchgear is open, the green light associated
 		      with the switchgear shall be illuminated.}\\
@@ -95,9 +102,9 @@
 	\item \emph{ The status of all switchgear shall be determined using
 		      auxiliary contacts that are mechanically ganged to the power contactors.}\\
 	      \textbf{The status of all switchgear is determined using
-		      auxiliary contacts that are mechanically
-		      ganged to the power contactors. These contacts are wired to
-		      \gls{plc} inputs.}
+		      auxiliary contacts that are mechanically ganged to the power
+		      contactors. These contacts are wired to inputs on the C0-08NA
+		      input module.}
 
 	\item \emph{ Each switchgear within the substation shall be
 		      controlled using one blue 22 mm button.}\\
@@ -111,35 +118,33 @@
 	\item \emph{ Each switchgear shall energize when its associated
 		      blue button is depressed if the switchgear is de-energized.}\\
 	      \textbf{When the blue button is depressed and its associated
-		      switchgear is de-energized,
-		      the switchgear energizes.}
+		      switchgear is de-energized, the switchgear energizes.}
 
 	\item \emph{ Each switchgear shall de-energize when its associated
 		      blue momentary button is depressed if the switchgear is energized.}\\
 	      \textbf{When the blue momentary button is depressed and its
-		      associated switchgear is energized,
-		      the switchgear de-energizes.}
+		      associated switchgear is energized, the switchgear de-energizes.}
 
 	\item \emph{ The bus switchgear and all feeder switchgear shall be
 		      open if the transformer switchgear is open. These switchgear may
 		      be open or closed if the transformer switchgear is closed.}\\
 	      \textbf{If the transformer switchgear is open, the bus switchgear
-		      and all feeder switchgear are held
-		      open. If the transformer switchgear is closed, the bus
-		      switchgear and feeder switchgear
+		      and all feeder switchgear are held open. If the transformer
+		      switchgear is closed, the bus switchgear and feeder switchgear
 		      may be open or closed.}
 
 	\item \emph{ All feeder switchgear shall be open if the bus
 		      switchgear is open. These switchgear may be open or closed if the
 		      bus switchgear is closed.}\\
 	      \textbf{If the bus switchgear is open, all feeder switchgear are
-		      held open. If the bus switchgear
-		      is closed, the feeder switchgear may be open or closed.}
+		      held open. If the bus switchgear is closed, the feeder switchgear
+		      may be open or closed.}
 
 	\item \emph{ The motor load should have properly-sized over-current
 		      protection.}\\
-	      \textbf{The motor load is protected by a thermal overload relay rated for 1.6A.
-		      This decision is supported by a motor full-load current of 1.2A and \gls{nfpa} 70 (\gls{nec}) Article 430.}
+	      \textbf{The motor is protected by an adjustable thermal overload
+		      relay (LRD06, 1.2--1.8A) set to trip at 1.38A (115\% of the 1.2A
+		      full-load current), per \gls{nfpa} 70 (\gls{nec}) 430.32(A)(1).}
 
 	\item \emph{ If the motor overloads, the control system should
 		      indicate the fault.}\\
@@ -150,17 +155,67 @@
 		      the associated feeder switchgear (transfer trip) and not affect
 		      the state of any other switchgear.}\\
 	      \textbf{If the motor overloads, the control system opens the
-		      associated feeder switchgear
-		      (transfer trip). The state of all other switchgear is not affected.}
+		      associated feeder switchgear (transfer trip). The state of all
+		      other switchgear is not affected.}
 
 	\item \emph{ The motor speed may be controllable via a
 		      \gls{vfd}.}\\
-	      \textbf{The motor speed is controllable via an Automation Direct GS13N-20P2
-		      \gls{vfd}.}
+	      \textbf{The motor speed is controllable via an Automation Direct
+		      GS13N-20P2 \gls{vfd}.}
 
-	      \
-	\item \emph {Teams may develop a Python script that calculates the loading on the transformer
-		      for any combination of loading from the resistor bank, capacitor bank, or motor. }\\
-	      \textbf{We developed a Python script that outputs a CSV of all combinations of loading
-		      from the resistor bank, capacitor bank, or motor that produce an overload in the transformer.}
+	      % --- Section 3.2: LabVolt equipment ---
+	\item \emph{The substation components shall be assembled according to
+		      the one-line diagram shown in Figure 1.}\\
+	      \textbf{The substation components are assembled according to the
+		      one-line diagram shown in Figure 1.}
+
+	\item \emph{The substation electrical service shall be provided by a
+		      variable three-phase 120/208 V source from the LabVolt 8821 power
+		      supply.}\\
+	      \textbf{The substation is supplied by the LabVolt 8821 power supply
+		      using its fixed three-phase 120/208 V, 60 Hz output (rated 15A).}
+
+	\item \emph{The substation transformer shall be a $\Delta$-$\Delta$
+		      208 V/208 V LabVolt 8348 three-phase transformer.}\\
+	      \textbf{The substation transformer is a LabVolt 8348 connected
+		      $\Delta$-$\Delta$, 208 V/208 V. Each of its three transformers is
+		      rated 250 VA, giving a bank rating of 750 VA.}
+
+	\item \emph{The load on feeder one shall be provided by a wye-connected
+		      LabVolt 8311 resistive load bank and a delta-connected LabVolt
+		      8331 capacitive load bank.}\\
+	      \textbf{Feeder one is loaded by a wye-connected LabVolt 8311
+		      resistive bank (12--84 W per phase at 120 V, 252 W maximum) and a
+		      delta-connected LabVolt 8331 capacitive bank (12--84 var per phase
+		      at 120 V, 756 var maximum at 208 V).}
+
+	\item \emph{The load on feeder two shall be provided by a LabVolt 8221
+		      squirrel cage induction motor.}\\
+	      \textbf{Feeder two is loaded by a LabVolt 8221 four-pole squirrel
+		      cage induction motor (120/208 V, 60 Hz, three-phase, 175 W
+		      mechanical, 1670 r/min, 1.2A nominal current).}
+
+	\item \emph{The mechanical load on the motor shall be provided by a
+		      LabVolt 8960 dynamometer.}\\
+	      \textbf{The motor is mechanically loaded by a LabVolt 8960
+		      dynamometer.}
+
+	\item \emph{Total load on both feeders shall not exceed the rated
+		      capacity of the substation transformer.}\\
+	      \textbf{Total load is kept at or below the 750 VA transformer rating
+		      (3 $\times$ 250 VA). The Python script (spec~\ref{spec:python})
+		      evaluates all 640 combinations of resistive bank step, capacitive
+		      bank step, and measured motor operating point at 120/208 V.
+		      Twelve combinations exceed 750 VA, with a maximum of 797 VA. All
+		      twelve use the maximum capacitive step (171.4~$\Omega$ per phase),
+		      so the capacitive bank is never set to its maximum step.}
+
+	\item \label{spec:python}
+	      \emph {Teams may develop a Python script that calculates the loading
+		      on the transformer for any combination of loading from the
+		      resistor bank, capacitor bank, or motor. }\\
+	      \textbf{We developed a Python script that outputs a CSV of all
+		      combinations of loading from the resistor bank, capacitor bank, or
+		      motor that produce an overload in the transformer.}
 \end{enumerate}
+
