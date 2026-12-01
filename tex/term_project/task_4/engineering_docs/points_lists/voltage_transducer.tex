@@ -1,0 +1,25 @@
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.15]{Pictures/voltage_transducer}
+	\caption{Aux Switchgear Relay}
+\end{figure}
+\begin{table}[!htp]\centering\small
+	\caption{Voltage_transducer}\label{tab:volt_transducer}
+	\resizebox{\textwidth}{!}{
+		\begin{tabular}{lcccccccccll}
+			\toprule
+			                                  &                         & \multicolumn{7}{c}{\textbf{POINT TYPE}}     &                                            &             &                                                                                                                                      \\ \cmidrule(lr){3-9}
+			                                  &                         & \multicolumn{6}{c}{\textbf{Hardware Point}} & \multicolumn{1}{c}{\textbf{Virtual Point}} &             &             &                                                                                                                        \\ \cmidrule(lr){3-8}\cmidrule(lr){9-9}
+
+			\textbf{Point Description}        & \textbf{Origin Address} & \textbf{DO}                                 & \textbf{DI}                                & \textbf{AO} & \textbf{AI} & \textbf{Pwr} & \textbf{Mech Pt} &   & \textbf{Destination Address} & \textbf{Destination Description} & \textbf{Notes} \\ \midrule
+			\textbf{Voltage transducer}       &                         &                                             &                                            &             &             &              &                  &   &                              &                                  &                \\ \midrule
+			Negative Output Voltage Tranducer & Negative                & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 0V                           & 0V Input                                          \\\midrule
+			Negative Output Voltage Tranducer & Negative                & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 0V                           & 0V Input                                          \\
+			Negative Output Voltage Tranducer & Negative                & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 0V                           & 0V Input                                          \\
+			Positve Output Voltage Tranducer  & Positve                 & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & CH2                          & CH2 Input                                         \\
+			\textbf{Total Points:}            &                         &                                             &                                            &             &             & 4            & 0                &   &                              &                                  &                \\ \bottomrule
+		\end{tabular}
+	}
+\end{table}
+

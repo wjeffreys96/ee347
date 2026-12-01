@@ -1,7 +1,7 @@
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[scale=0.4]{Pictures/0to10VDCInput}
+	\includegraphics[scale=0.15]{Pictures/0to10VDCInput}
 	\caption{Aux Switchgear Relay}
 \end{figure}
 \begin{table}[!htp]\centering\small
@@ -9,13 +9,17 @@
 	\resizebox{\textwidth}{!}{
 		\begin{tabular}{lcccccccccll}
 			\toprule
-			                           &                         & \multicolumn{7}{c}{\textbf{POINT TYPE}}     &                                            &             &                                                                                                                                      \\ \cmidrule(lr){3-9}
-			                           &                         & \multicolumn{6}{c}{\textbf{Hardware Point}} & \multicolumn{1}{c}{\textbf{Virtual Point}} &             &             &                                                                                                                        \\ \cmidrule(lr){3-8}\cmidrule(lr){9-9}
+			                       &                         & \multicolumn{7}{c}{\textbf{POINT TYPE}}     &                                            &             &                                                                                                                                       \\ \cmidrule(lr){3-9}
+			                       &                         & \multicolumn{6}{c}{\textbf{Hardware Point}} & \multicolumn{1}{c}{\textbf{Virtual Point}} &             &             &                                                                                                                         \\ \cmidrule(lr){3-8}\cmidrule(lr){9-9}
 
-			\textbf{Point Description} & \textbf{Origin Address} & \textbf{DO}                                 & \textbf{DI}                                & \textbf{AO} & \textbf{AI} & \textbf{Pwr} & \textbf{Mech Pt} &   & \textbf{Destination Address} & \textbf{Destination Description} & \textbf{Notes} \\ \midrule
-			\textbf{Banana Plugs}      &                         &                                             &                                            &             &             &              &                  &   &                              &                                  &                \\ \midrule
-			PCC Red Banana Plug Input  & 1                       & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 1L1                          & Transformer Switchgear Contact   &                \\
-			\textbf{Total Points:}     &                         &                                             &                                            &             &             & 16           &                  &   &                              &                                  &                \\ \bottomrule
+			\textbf{PLC input}     & \textbf{Origin Address} & \textbf{DO}                                 & \textbf{DI}                                & \textbf{AO} & \textbf{AI} & \textbf{Pwr} & \textbf{Mech Pt} &   & \textbf{Destination Address} & \textbf{Destination Description}  & \textbf{Notes} \\ \midrule
+			\textbf{Banana Plugs}  &                         &                                             &                                            &             &             &              &                  &   &                              &                                   &                \\ \midrule
+			CH1 Input              & CH1                     & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & Positve                      & Positve Output Voltage Tranducer                   \\\midrule
+			CH2 Input              & CH2                     & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & Positve                      & Positve Output Voltage Tranducer                   \\
+			0V Input               & 0V                      & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & Negative                     & Negative Output Voltage Tranducer                  \\
+			0V Input               & 0V                      & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & Negative                     & Negative Output Voltage Tranducer                  \\
+			0V Input               & 0V                      & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & Negative                     & Negative Output Voltage Tranducer                  \\
+			\textbf{Total Points:} &                         &                                             &                                            &             &             & 5            &                  &   &                              &                                   &                \\ \bottomrule
 		\end{tabular}
 	}
 \end{table}

@@ -1,6 +1,6 @@
 \begin{figure}[H]
 	\centering
-	\includegraphics[scale=0.4]{Pictures/Transducer}
+	\includegraphics[scale=0.1]{Pictures/Transducer}
 	\caption{Aux Switchgear Relay}
 \end{figure}
 \begin{table}[!htp]\centering\small
@@ -12,9 +12,14 @@
 			                           &                         & \multicolumn{6}{c}{\textbf{Hardware Point}} & \multicolumn{1}{c}{\textbf{Virtual Point}} &             &             &                                                                                                                        \\ \cmidrule(lr){3-8}\cmidrule(lr){9-9}
 
 			\textbf{Point Description} & \textbf{Origin Address} & \textbf{DO}                                 & \textbf{DI}                                & \textbf{AO} & \textbf{AI} & \textbf{Pwr} & \textbf{Mech Pt} &   & \textbf{Destination Address} & \textbf{Destination Description} & \textbf{Notes} \\ \midrule
-			\textbf{Banana Plugs}      &                         &                                             &                                            &             &             &              &                  &   &                              &                                  &                \\ \midrule
-			PCC Red Banana Plug Input  & 1                       & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 1L1                          & Transformer Switchgear Contact   &                \\
-			\textbf{Total Points:}     &                         &                                             &                                            &             &             & 16           &                  &   &                              &                                  &                \\ \bottomrule
+			\textbf{Transducers}       &                         &                                             &                                            &             &             &              &                  &   &                              &                                  &                \\ \midrule
+			Bus Transducer Ground      & Ground                  & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 3                            & 0-20mA Input CH3                                  \\\midrule
+			Bus Transducer Positive    & Positive                & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 24V                          & 0-20mA Input 24V                                  \\
+			F1 Transducer Ground       & Ground                  & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 1                            & 0-20mA Input CH1                                  \\
+			F1 Transducer Positive     & Positive                & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 24V                          & 0-20mA Input 24V                                  \\
+			PCC Transducer Ground      & Ground                  & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 2                            & 0-20mA Input CH2                                  \\
+			PCC Transducer Positive    & Positive                & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 24V                          & 0-20mA Input 24V                                  \\
+			\textbf{Total Points:}     &                         &                                             &                                            &             &             & 6            &                  &   &                              &                                  &                \\ \bottomrule
 		\end{tabular}
 	}
 \end{table}
