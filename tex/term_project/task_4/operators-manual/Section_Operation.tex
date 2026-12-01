@@ -24,7 +24,7 @@
 	      switch gear.
 	      \stepimg{Pictures/xfmr_button.jpg}
 	      \stepimg{Pictures/HMI}
-	      \textbf{Note:} The switch gears mush the closed sequentially. The XFMR SG muxh be close first, followed by the bus SG.
+	      \textbf{Note:} The switch gears must the closed sequentially. The XFMR SG must be close first, followed by the bus SG.
 	      Once this is done F1 and F2 can be closed in any order. If you open the bus or xfmr SG while the others are closed each SG
 	      that is further in the hierarchy will also be opened. For example opening the bus SG while all are closed will open both
 	      F1 and F2 and leave the xfmr SG closed.
@@ -41,7 +41,11 @@
 	      green light dim.
 	\item Press the "Start Motor" button in the bottom left of the HMI display to start the motor.
 	\item Use the slider labeled "Motor Speed" on the HMI to adjust the operating frequency between 0-60Hz.
-	\item Use the slider labeled "Ramp Time" to adjust how quickly the frequency can change.
+	\item Use the slider labeled "Ramp Time" to adjust how quickly the frequency can change, 0-600 seconds.
+	\item If there is a fault the overload relay will open the F2 SG. You will see a lock on the HMI icon for
+	      F2 and the fault light in the bottom right of the HMI will turn red. To fix the fault you  must flip the switch in
+	      the overload relay. Once the fault light returns to green and the F2 icon is no longer locked you may
+	      give power to the load.
 	\item When you are done de-energize the panel by opening all SG's.
 	\item Turn off the power to the rack by turning the relay clockwise
 	      \stepimg{Pictures/poweroff.jpg}
