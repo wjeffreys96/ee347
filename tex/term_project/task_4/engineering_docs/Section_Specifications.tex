@@ -96,8 +96,8 @@
 
 	\item \emph{ When switchgear is closed, the green light associated
 		      with the switchgear shall be off.}\\
-	      \textbf{When switchgear is closed, the green light associated
-		      with the switchgear is off.}
+	      \textbf{When switchgear is closed, the green light associated with
+		      the switchgear is off.}
 
 	\item \emph{ The status of all switchgear shall be determined using
 		      auxiliary contacts that are mechanically ganged to the power contactors.}\\
@@ -217,5 +217,66 @@
 	      \textbf{We developed a Python script that outputs a CSV of all
 		      combinations of loading from the resistor bank, capacitor bank, or
 		      motor that produce an overload in the transformer.}
-\end{enumerate}
 
+	      % --- Section 3.3: HMI Specifications ---
+	\item \emph{All of the switchgear momentary buttons shall be represented
+		      within the \gls{hmi}.}\\
+	      \textbf{Momentary buttons are represented in the HMI.}
+
+	\item \emph{Actuation of the \gls{hmi} buttons shall produce the same
+		      actions that occur when the associated 22 mm buttons are actuated, as
+		      described in Task 3.}\\
+	      \textbf{HMI button presses produce the same actions as pressing the 22 mm buttons}
+
+	\item \emph{The open/closed status of all switchgear shall be represented
+		      within the \gls{hmi}.}\\
+	      \textbf{The open closed status of all switchgears is represented in the HMI.}
+
+	\item \emph{The \gls{hmi} should display a one-line diagram of the
+		      substation, its feeders, and the loads.}\\
+	      \textbf{The HMI displays a one-line digram including feeders and loads.}
+
+	\item \emph{Each switchgear in the one-line diagram should be represented
+		      by a small square.}\\
+	      \textbf{Each switch-gear in the HMI is represented as a small square.}
+
+	\item \emph{The one-line diagram may be labeled to indicate the various
+		      components with the system.}\\
+	      \textbf{The one line diagram is labeled indicating system components.}
+
+	\item \emph{Touching a switchgear square may cause it to actuate. This
+		      specification clarifies specification 1.}\\
+	      \textbf{Touching the HMI switch-gear causes it to actuate.}
+
+	\item \emph{Each switchgear square may be green if its associated contactor
+		      is open and red if its associated contactor is closed. This
+		      specification clarifies specification 3.}\\
+	      \textbf{The HMI switch-gears are red when closed and green when open.}
+
+	\item \emph{The \gls{hmi} may include means for turning the motor load on
+		      and off via a \gls{vfd}.}\\
+	      \textbf{The hmi has a button to turn on the motor through the VFD.}
+
+	\item \emph{The \gls{hmi} may include means for managing the speed of the
+		      motor load.}\\
+	      \textbf{The HMI has a slider for controlling the motor speed between 0-60Hz.}
+
+	\item \emph{The \gls{hmi} may include means for managing ramp rates when
+		      the motor load is turned on and off (ramp rate up and ramp rate down).}\\
+	      \textbf{The HMI has a slider for adjusting the ramp rate.}
+
+	\item \emph{If the motor overloads, then the fault may be indicated
+		      within the \gls{hmi}.}\\
+	      \textbf{If the motor overloads the HMI fault light turns red.}
+
+	\item \emph{If the motor overloads, then the locked-out status of the
+		      associated switchgear may be indicated within the touch screen.}\\
+	      \textbf{If the motor overloads the lockout status is indicated but the
+		      lock icon on the feeder 2 switch-gear.}
+
+	\item \emph{The \gls{hmi} may indicate if a switch is locked out.}\\
+	      \textbf{The HMI indicated if a switch is locked out with a lock icon on the button.}
+
+	\item \emph{The \gls{hmi} may display the bus voltages.}\\
+	      \textbf{The HMI displays voltages an currents at each of the buses and switch-gears.}
+\end{enumerate}
