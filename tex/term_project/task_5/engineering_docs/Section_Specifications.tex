@@ -1,0 +1,349 @@
+\begin{enumerate}
+	\item \emph{ The lockout/tagout panel shall be used.}\\
+	      \textbf{The lockout relay was wired up and is required to be used
+		      to operate the panel.}
+
+	\item \emph{ Power shall be provided to the control circuits via
+		      appropriate \gls{plc} outputs.}\\
+	      \textbf{The control circuits are powered at 120 VAC. The 120 VAC
+		      contactor coils (LC1D09G7) are driven directly by the outputs of
+		      the CLICK C0-08TA output module (17--240 VAC).}
+
+	\item \emph{ The \gls{plc} shall be powered by a 120 VAC source.}\\
+	      \textbf{The \gls{plc} is powered by a 120 VAC source.}
+
+	\item \emph{ The design shall be implemented using a CLICK \gls{plc}.}\\
+	      \textbf{The design is implemented using a CLICK C0-11ARE-D \gls{plc}
+		      with a C0-08NA input module and a C0-08TA output module.}
+
+	\item \emph{ The design shall be implemented using the CLICK
+		      Programming Software.}\\
+	      \textbf{The C0-11ARE-D \gls{plc} is programmed using the CLICK
+		      Programming Software.}
+
+	\item \emph{ Power to the \gls{plc} shall be protected by a
+		      lock-out/tag-out mechanism.}\\
+	      \textbf{Power to the \gls{plc} is protected by a lock-out/tag-out
+		      mechanism.}
+
+	\item \emph{ The \gls{plc} shall be protected on the 120 VAC side by an
+		      appropriately-rated fuse.}\\
+	      \textbf{The \gls{plc} is protected on the 120 VAC side by a 3A fuse.
+		      The maximum total current of the 120 VAC circuit is 0.982A.
+		      Because this is a continuous load, the fuse is sized at 125\% of
+		      that current (1.25 $\times$ 0.982A = 1.23A) and rounded up to the
+		      next standard rating of 3A, per \gls{nfpa} 70 (\gls{nec}) 210.20(A)
+		      and 240.6(A).}
+
+	\item \emph{ All components shall be mounted on a panel.}\\
+	      \textbf{All components are mounted on a panel.}
+
+	\item \emph{ Strain reliefs or rubber grommets shall be used for
+		      all panel thru-holes.}\\
+	      \textbf{Rubber grommets are used on all panel thru-holes.}
+
+	\item \emph{ Appropriate and consistent color coding shall be used
+		      for all conductors and terminal blocks.}\\
+	      \textbf{Appropriate and consistent color coding is used for all
+		      conductors and terminal blocks.
+		      Line is red, neutral is white, green is ground, and black is 0v.}
+
+	\item \emph{ A red light shall be illuminated when the main
+		      intertie point is energized.}\\
+	      \textbf{A red light is illuminated when the main intertie point
+		      is energized.}
+
+	\item \emph{ Each switchgear within the substation shall be
+		      associated with the following:
+		      \begin{itemize}
+			      \item One 22 mm red pilot light
+			      \item One 22 mm green pilot light
+			      \item One 22 mm blue button
+			      \item One three-phase contactor
+		      \end{itemize}}
+	      \textbf{Each switchgear is associated with one 22 mm red pilot light,
+		      one 22 mm green pilot light, one 22 mm blue button, and one
+		      three-phase contactor (LC1D09G7). The pilot lights are 120 VAC and
+		      are wired directly to the 120 VAC source, with the neutral return
+		      completed through the contactor's auxiliary contact (LAD8N11).
+		      The auxiliary contact is also wired to an input on the C0-08NA
+		      input module. The blue button is wired to an input on the C0-08NA
+		      input module, and the contactor coil is driven by an output on the
+		      C0-08TA output module.}
+
+	\item \emph{ Each three-phase contactor shall be sized to handle
+		      the rated system voltage and the full-load current demanded by
+		      downstream assets.}\\
+	      \textbf{Each LC1D09G7 contactor is sized to handle the rated system
+		      voltage of 208V and the full-load current demanded by its
+		      downstream assets. The contactors are rated for 9A (AC-3), which
+		      exceeds the calculated full-load current of 1.4A.}
+
+	\item \emph{ When switchgear is open, the green light associated
+		      with the switchgear shall be illuminated.}\\
+	      \textbf{When switchgear is open, the green light associated with
+		      the switchgear is illuminated.}
+
+	\item \emph{ When switchgear is open, the red light associated with
+		      the switchgear shall be off.}\\
+	      \textbf{When switchgear is open, the red light associated with
+		      the switchgear is off.}
+
+	\item \emph{ When switchgear is closed, the red light associated
+		      with the switchgear shall be illuminated.}\\
+	      \textbf{When switchgear is closed, the red light associated with
+		      the switchgear is illuminated.}
+
+	\item \emph{ When switchgear is closed, the green light associated
+		      with the switchgear shall be off.}\\
+	      \textbf{When switchgear is closed, the green light associated with
+		      the switchgear is off.}
+
+	\item \emph{ The status of all switchgear shall be determined using
+		      auxiliary contacts that are mechanically ganged to the power contactors.}\\
+	      \textbf{The status of all switchgear is determined using
+		      auxiliary contacts that are mechanically ganged to the power
+		      contactors. These contacts are wired to inputs on the C0-08NA
+		      input module.}
+
+	\item \emph{ Each switchgear within the substation shall be
+		      controlled using one blue 22 mm button.}\\
+	      \textbf{Each switchgear within the substation is controlled using
+		      one blue 22 mm button.}
+
+	\item \emph{ Each button shall be labeled to indicate its
+		      associated switchgear.}\\
+	      \textbf{Each button is labeled to indicate its associated switchgear.}
+
+	\item \emph{ Each switchgear shall energize when its associated
+		      blue button is depressed if the switchgear is de-energized.}\\
+	      \textbf{When the blue button is depressed and its associated
+		      switchgear is de-energized, the switchgear energizes.}
+
+	\item \emph{ Each switchgear shall de-energize when its associated
+		      blue momentary button is depressed if the switchgear is energized.}\\
+	      \textbf{When the blue momentary button is depressed and its
+		      associated switchgear is energized, the switchgear de-energizes.}
+
+	\item \emph{ The bus switchgear and all feeder switchgear shall be
+		      open if the transformer switchgear is open. These switchgear may
+		      be open or closed if the transformer switchgear is closed.}\\
+	      \textbf{If the transformer switchgear is open, the bus switchgear
+		      and all feeder switchgear are held open. If the transformer
+		      switchgear is closed, the bus switchgear and feeder switchgear
+		      may be open or closed.}
+
+	\item \emph{ All feeder switchgear shall be open if the bus
+		      switchgear is open. These switchgear may be open or closed if the
+		      bus switchgear is closed.}\\
+	      \textbf{If the bus switchgear is open, all feeder switchgear are
+		      held open. If the bus switchgear is closed, the feeder switchgear
+		      may be open or closed.}
+
+	\item \emph{ The motor load should have properly-sized over-current
+		      protection.}\\
+	      \textbf{The motor is protected by an adjustable thermal overload
+		      relay (LRD06, 1.0--1.6A) set to trip at 1.38A (115\% of the 1.2A
+		      full-load current), per \gls{nfpa} 70 (\gls{nec}) 430.32(A)(1).}
+
+	\item \emph{ If the motor overloads, the control system should
+		      indicate the fault.}\\
+	      \textbf{If the motor overloads, the control system indicates the
+		      fault via an orange 22mm pilot light.}
+
+	\item \emph{ If the motor overloads, the control system should open
+		      the associated feeder switchgear (transfer trip) and not affect
+		      the state of any other switchgear.}\\
+	      \textbf{If the motor overloads, the control system opens the
+		      associated feeder switchgear (transfer trip). The state of all
+		      other switchgear is not affected.}
+
+	\item \emph{ The motor speed may be controllable via a
+		      \gls{vfd}.}\\
+	      \textbf{The motor speed is controllable via an Automation Direct
+		      GS13N-20P2 \gls{vfd}.}
+
+	      % --- Section 3.2: LabVolt equipment ---
+	\item \emph{The substation components shall be assembled according to
+		      the one-line diagram shown in Figure 1.}\\
+	      \textbf{The substation components are assembled according to the
+		      one-line diagram shown in Figure 1.}
+
+	\item \emph{The substation electrical service shall be provided by a
+		      variable three-phase 120/208 V source from the LabVolt 8821 power
+		      supply.}\\
+	      \textbf{The substation is supplied by the LabVolt 8821 power supply
+		      using its fixed three-phase 120/208 V, 60 Hz output (rated 15A).}
+
+	\item \emph{The substation transformer shall be a $\Delta$-$\Delta$
+		      208 V/208 V LabVolt 8348 three-phase transformer.}\\
+	      \textbf{The substation transformer is a LabVolt 8348 connected
+		      $\Delta$-$\Delta$, 208 V/208 V. Each of its three transformers is
+		      rated 250 VA, giving a bank rating of 750 VA.}
+
+	\item \emph{The load on feeder one shall be provided by a wye-connected
+		      LabVolt 8311 resistive load bank and a delta-connected LabVolt
+		      8331 capacitive load bank.}\\
+	      \textbf{Feeder one is loaded by a wye-connected LabVolt 8311
+		      resistive bank (12--84 W per phase at 120 V, 252 W maximum) and a
+		      delta-connected LabVolt 8331 capacitive bank (12--84 var per phase
+		      at 120 V, 756 var maximum at 208 V).}
+
+	\item \emph{The load on feeder two shall be provided by a LabVolt 8221
+		      squirrel cage induction motor.}\\
+	      \textbf{Feeder two is loaded by a LabVolt 8221 four-pole squirrel
+		      cage induction motor (120/208 V, 60 Hz, three-phase, 175 W
+		      mechanical, 1670 r/min, 1.2A nominal current).}
+
+	\item \emph{The mechanical load on the motor shall be provided by a
+		      LabVolt 8960 dynamometer.}\\
+	      \textbf{The motor is mechanically loaded by a LabVolt 8960
+		      dynamometer.}
+
+	\item \emph{Total load on both feeders shall not exceed the rated
+		      capacity of the substation transformer.}\\
+	      \textbf{Total load is kept at or below the 750 VA transformer rating
+		      (3 $\times$ 250 VA). The Python script (spec~\ref{spec:python})
+		      evaluates all 640 combinations of resistive bank step, capacitive
+		      bank step, and measured motor operating point at 120/208 V.
+		      Twelve combinations exceed 750 VA, with a maximum of 797 VA. All
+		      twelve use the maximum capacitive step (171.4~$\Omega$ per phase),
+		      so the capacitive bank is never set to its maximum step.}
+
+	\item \label{spec:python}
+	      \emph {Teams may develop a Python script that calculates the loading
+		      on the transformer for any combination of loading from the
+		      resistor bank, capacitor bank, or motor. }\\
+	      \textbf{We developed a Python script that outputs a CSV of all
+		      combinations of loading from the resistor bank, capacitor bank, or
+		      motor that produce an overload in the transformer.}
+
+	      % --- Section 3.3: HMI Specifications ---
+	\item \emph{All of the switchgear momentary buttons shall be represented
+		      within the \gls{hmi}.}\\
+	      \textbf{Momentary buttons are represented in the HMI.}
+
+	\item \emph{Actuation of the \gls{hmi} buttons shall produce the same
+		      actions that occur when the associated 22 mm buttons are actuated, as
+		      described in Task 3.}\\
+	      \textbf{HMI button presses produce the same actions as pressing the 22 mm buttons.}
+
+	\item \emph{The open/closed status of all switchgear shall be represented
+		      within the \gls{hmi}.}\\
+	      \textbf{The open/closed status of all switchgears is represented in the HMI.}
+
+	\item \emph{The \gls{hmi} should display a one-line diagram of the
+		      substation, its feeders, and the loads.}\\
+	      \textbf{The HMI displays a one-line diagram including feeders and loads.}
+
+	\item \emph{Each switchgear in the one-line diagram should be represented
+		      by a small square.}\\
+	      \textbf{Each switchgear in the HMI is represented as a small square.}
+
+	\item \emph{The one-line diagram may be labeled to indicate the various
+		      components with the system.}\\
+	      \textbf{The one-line diagram is labeled indicating system components.}
+
+	\item \emph{Touching a switchgear square may cause it to actuate. This
+		      specification clarifies specification 1.}\\
+	      \textbf{Touching the HMI switchgear causes it to actuate.}
+
+	\item \emph{Each switchgear square may be green if its associated contactor
+		      is open and red if its associated contactor is closed. This
+		      specification clarifies specification 3.}\\
+	      \textbf{The HMI switchgears are red when closed and green when open.}
+
+	\item \emph{The \gls{hmi} may include means for turning the motor load on
+		      and off via a \gls{vfd}.}\\
+	      \textbf{The HMI has a button to turn on the motor through the VFD.}
+
+	\item \emph{The \gls{hmi} may include means for managing the speed of the
+		      motor load.}\\
+	      \textbf{The HMI has a slider for controlling the motor speed between 0--60 Hz.}
+
+	\item \emph{The \gls{hmi} may include means for managing ramp rates when
+		      the motor load is turned on and off (ramp rate up and ramp rate down).}\\
+	      \textbf{The HMI has a slider for adjusting the ramp rate.}
+
+	\item \emph{If the motor overloads, then the fault may be indicated
+		      within the \gls{hmi}.}\\
+	      \textbf{If the motor overloads, the HMI fault light turns red.}
+
+	\item \emph{If the motor overloads, then the locked-out status of the
+		      associated switchgear may be indicated within the touch screen.}\\
+	      \textbf{If the motor overloads, the lockout status is indicated by the
+		      lock icon on the feeder 2 switchgear.}
+
+	\item \emph{The \gls{hmi} may indicate if a switch is locked out.}\\
+	      \textbf{The HMI indicates if a switch is locked out with a lock icon on the button.}
+
+	\item \emph{The \gls{hmi} may display the bus voltages.}\\
+	      \textbf{The HMI displays voltages and currents at each of the buses and switchgears.}
+
+	      % --- Section 3.4: Blackstart Specifications ---
+	\item \emph{A separate \gls{hmi} window shall be used to manage the blackstart
+		      recovery process.}\\
+	      \textbf{A dedicated blackstart recovery window is implemented on the
+		      \gls{hmi} to manage and monitor the restoration sequence.}
+
+	\item \emph{A button within the \gls{hmi} shall be used to instantiate loss of
+		      electrical service at the intertie point by disconnecting the
+		      transformer switchgear from the intertie.}\\
+	      \textbf{The blackstart \gls{hmi} window includes a service-loss button
+		      that opens the transformer switchgear, disconnecting the substation
+		      from the intertie and cascading open the downstream bus and feeder
+		      switchgears.}
+
+	\item \emph{A button within the \gls{hmi} shall be used to initiate the
+		      blackstart recovery process.}\\
+	      \textbf{The blackstart \gls{hmi} window includes a recovery start button
+		      that triggers the automated restoration sequence in the \gls{plc}.}
+
+	\item \emph{The transformer switchgear shall close five seconds after the
+		      blackstart recovery sequence is initiated.}\\
+	      \textbf{Upon initiating the blackstart recovery sequence, a \gls{plc}
+		      timer delays for five seconds before closing the transformer
+		      switchgear.}
+
+	\item \emph{The bus switchgear shall close five seconds after the transformer
+		      switchgear has closed.}\\
+	      \textbf{Once the transformer switchgear auxiliary contact confirms
+		      closure, a second \gls{plc} timer delays for five seconds before
+		      closing the bus switchgear.}
+
+	\item \emph{The first feeder switchgear shall close five seconds after the
+		      bus switchgear has closed.}\\
+	      \textbf{Once the bus switchgear auxiliary contact confirms closure, a
+		      third \gls{plc} timer delays for five seconds before closing the
+		      feeder 1 switchgear.}
+
+	\item \emph{The second feeder switchgear shall close five seconds after the
+		      first feeder switchgear has closed.}\\
+	      \textbf{Once the feeder 1 switchgear auxiliary contact confirms closure,
+		      a fourth \gls{plc} timer delays for five seconds before closing the
+		      feeder 2 switchgear.}
+
+	\item \emph{A \gls{plc}-based voltage measurement may be used to ensure the
+		      intertie voltage is $1.0 \pm 5\%$ prior to closing the transformer
+		      switchgear. This is an alternative to using a time delay,
+		      specification 4.}\\
+	      \textbf{Voltage transducers wired to the CLICK C0-04AD-2 analog input
+		      module monitor the intertie voltage and verify it is within $1.0 \pm 5\%$
+		      pu (114--126 V line-to-neutral / 197.6--218.4 V line-to-line) before
+		      permitting the transformer switchgear to close.}
+
+	\item \emph{A \gls{plc}-based voltage measurement may be used to ensure the
+		      transformer secondary voltage is $1.0 \pm 5\%$ prior to closing the
+		      bus switchgear. This is an alternative to using a time delay,
+		      specification 5.}\\
+	      \textbf{The \gls{plc} monitors the transformer secondary voltage via the
+		      analog voltage transducer input and verifies it is within $1.0 \pm 5\%$
+		      pu before closing the bus switchgear.}
+
+	\item \emph{A \gls{plc}-based voltage measurement may be used to ensure the
+		      bus voltage is $1.0 \pm 5\%$ prior to sequentially closing the
+		      feeder switchgear. This is an alternative to using a time delay,
+		      specifications 6 and 7.}\\
+	      \textbf{The \gls{plc} verifies that the bus voltage is within $1.0 \pm 5\%$
+		      pu prior to sequentially closing feeder 1 and feeder 2 switchgears.}
+\end{enumerate}

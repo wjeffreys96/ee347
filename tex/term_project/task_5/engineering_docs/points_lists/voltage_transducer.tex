@@ -1,0 +1,29 @@
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.15]{Pictures/voltage_transducer}
+	\caption{Voltage Transducer}
+\end{figure}
+\begin{table}[!htp]\centering\small
+	\caption{Voltage Transducer}\label{tab:volt_transducer}
+	\resizebox{\textwidth}{!}{
+		\begin{tabular}{lcccccccccll}
+			\toprule
+			                                      &                         & \multicolumn{7}{c}{\textbf{POINT TYPE}}     &                                            &             &                                                                                                                                      \\ \cmidrule(lr){3-9}
+			                                      &                         & \multicolumn{6}{c}{\textbf{Hardware Point}} & \multicolumn{1}{c}{\textbf{Virtual Point}} &             &             &                                                                                                                        \\ \cmidrule(lr){3-8}\cmidrule(lr){9-9}
+
+			\textbf{Point Description}            & \textbf{Origin Address} & \textbf{DO}                                 & \textbf{DI}                                & \textbf{AO} & \textbf{AI} & \textbf{Pwr} & \textbf{Mech Pt} &   & \textbf{Destination Address} & \textbf{Destination Description} & \textbf{Notes} \\ \midrule
+			\textbf{Voltage transducer}           &                         &                                             &                                            &             &             &              &                  &   &                              &                                  &                \\ \midrule
+			Negative Output Voltage Transducer, 1 & 1                       & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 0V                           & 0V Input                                          \\\midrule
+			Positive Output Voltage Transducer, 1 & 2                       & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & CH2                          & CH2 Input                                         \\
+			Negative Input Voltage Transducer, 1  & 3                       & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 18                           & Rack, XFMR VL, Green, Left                        \\
+			Positive Input Voltage Transducer, 1  & 4                       & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 19                           & Rack, XFMR VL, Green, Right                       \\
+			Negative Output Voltage Transducer, 2 & 1                       & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 0V                           & 0V Input                                          \\
+			Positive Output Voltage Transducer, 2 & 2                       & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & CH1                          & CH1 Input                                         \\
+			Negative Input Voltage Transducer, 2  & 3                       & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & Neutral                      & Neutral                                           \\
+			Positive Input Voltage Transducer, 2  & 4                       & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 1                            & 3-Phase Fuse, Red Phase In                        \\
+			\textbf{Total Points:}                &                         &                                             &                                            &             &             & 6            & 0                &   &                              &                                  &                \\ \bottomrule
+		\end{tabular}
+	}
+\end{table}
+

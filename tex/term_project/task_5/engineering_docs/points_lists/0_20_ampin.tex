@@ -1,0 +1,25 @@
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.15]{Pictures/0to20mAInput}
+	\caption{C0-04AD-1}
+\end{figure}
+\begin{table}[!htp]\centering\small
+	\caption{20mA Input block}\label{tab:_20_ampin}
+	\resizebox{\textwidth}{!}{
+		\begin{tabular}{lcccccccccll}
+			\toprule
+			                           &                         & \multicolumn{7}{c}{\textbf{POINT TYPE}}     &                                            &             &                                                                                                                                      \\ \cmidrule(lr){3-9}
+			                           &                         & \multicolumn{6}{c}{\textbf{Hardware Point}} & \multicolumn{1}{c}{\textbf{Virtual Point}} &             &             &                                                                                                                        \\ \cmidrule(lr){3-8}\cmidrule(lr){9-9}
+
+			\textbf{Point Description} & \textbf{Origin Address} & \textbf{DO}                                 & \textbf{DI}                                & \textbf{AO} & \textbf{AI} & \textbf{Pwr} & \textbf{Mech Pt} &   & \textbf{Destination Address} & \textbf{Destination Description} & \textbf{Notes} \\ \midrule
+			\textbf{PLC input}         &                         &                                             &                                            &             &             &              &                  &   &                              &                                  &                \\ \midrule
+			0-20mA Input CH1           & CH1                     & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & Ground                       & Transducer Ground                                 \\\midrule
+			0-20mA Input CH2           & CH2                     & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & Ground                       & Transducer Ground                                 \\
+			0-20mA Input CH3           & CH3                     & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & Ground                       & Transducer Ground                                 \\
+			24V Input                  & 24V                     & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 1                            & 24VDC power supply output                         \\
+			0V Input                   & 0V                      & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & 2                            & 24VDC Power supply 0V                             \\
+			\textbf{Total Points:}     &                         &                                             &                                            &             &             & 5            &                  &   &                              &                                  &                \\ \bottomrule
+		\end{tabular}
+	}
+\end{table}
+

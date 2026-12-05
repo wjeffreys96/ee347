@@ -1,0 +1,24 @@
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.15]{Pictures/HMI}
+	\caption{HMI Display}
+\end{figure}
+\begin{table}[!htp]\centering\small
+	\caption{HMI}\label{tab:HMI}
+	\resizebox{\textwidth}{!}{
+		\begin{tabular}{lcccccccccll}
+			\toprule
+			                           &                         & \multicolumn{7}{c}{\textbf{POINT TYPE}}     &                                            &             &                                                                                                                                      \\ \cmidrule(lr){3-9}
+			                           &                         & \multicolumn{6}{c}{\textbf{Hardware Point}} & \multicolumn{1}{c}{\textbf{Virtual Point}} &             &             &                                                                                                                        \\ \cmidrule(lr){3-8}\cmidrule(lr){9-9}
+
+			\textbf{Point Description} & \textbf{Origin Address} & \textbf{DO}                                 & \textbf{DI}                                & \textbf{AO} & \textbf{AI} & \textbf{Pwr} & \textbf{Mech Pt} &   & \textbf{Destination Address} & \textbf{Destination Description} & \textbf{Notes} \\ \midrule
+			\textbf{HMI}               &                         &                                             &                                            &             &             &              &                  &   &                              &                                  &                \\ \midrule
+			Neutral                    & N                       & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & Neutral                      & Rhino 12V Power Supply Neutral                    \\\midrule
+			Ground                     & G                       & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & Ground                       & Rhino 12V Power Supply Ground                     \\
+			Positive                   & P                       & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & Positive                     & Rhino 12V Power Supply Positive                   \\
+			Port 1                     & P1                      & 0                                           & 0                                          & 0           & 0           & 1            & 0                & 0 & RS-232                       & PLC RS-232 Port                                   \\
+			\textbf{Total Points:}     &                         &                                             &                                            &             &             & 4            &                  &   &                              &                                  &                \\ \bottomrule
+		\end{tabular}
+	}
+\end{table}
+

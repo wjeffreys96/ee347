@@ -1,0 +1,55 @@
+\paragraph{} For all NFPA 70 requirements the 2014 draft version was used.
+
+\begin{itemize}
+\item Lockout/Tagout Procedure - Annex G {\newline} {\indent}
+We followed the sequence of the lockout/tagout procedure as relevant.
+
+\item Conductor sizing - 310.15 {\newline} {\indent}
+18 gauge wire was used in the panel according with table 310.15(B)(16).
+This decision was based on an expected maximum current
+draw of 0.982A for this control system.
+And is well under the maximum 14A that 18 gauge wire is allowed.
+% 0.9(power supply)+16m(PLC)+16m(inputs)+10m(outputs)+40m(both lights)=982mA
+
+\item Ampacity factor - 210.19(A)(1) and 210.20(A) {\newline} {\indent}
+Because this system will be operated as a continuous load, the
+conductors and overcurrent protection must be rated for 125 percent
+of the continuous load, including the updated control equipment such as
+the HMI and the Rhino power supply. With the combined continuous load
+(replace with updated total A if changed, e.g., $X.XX\text{A} \times 1.25 = Y.YY\text{A}$),
+the required rating remains well below the 14A maximum allowable ampacity
+of the 18AWG conductors and within the overcurrent device rating.
+
+\item Fuse sizing - 240.6 and 210.20(A) {\newline} {\indent}
+The system is a continuous load, so the fuses must be sized at 125
+percent of the load: $0.982\text{A} \times 1.25 = 1.23\text{A}$.
+The next standard fuse size in 240.6(A) above this is 3A, so we
+selected 3A fuses. This is well below the 14A conductor limit.
+
+\item Equipment grounding - 250.119 and 250.122 {\newline} {\indent}
+All grounding wires are green in compliance with 250.119.
+The equipment grounding conductors were sized using 14AWG copper wire
+(or 18AWG for internal low-amperage control circuits) according to
+Table 250.122, which requires a minimum of 14AWG copper for circuits
+protected by overcurrent devices rated at 15A or less.
+
+\item Conductor location use - 310.10(A) {\newline} {\indent}
+All wires selected for this system are of type THHN. This wire is
+acceptable for the dry conditions in which
+our panel will operate.
+
+\item Adjustable-speed drive systems - 430.120 to 430.131 (Article 430, Part X) {\newline} {\indent}
+Because the VFD controls the motor’s speed, this is the part of the code that covers it.
+The VFD was installed following these requirements as relevant.
+
+\item VFD input conductor sizing - 430.122 {\newline} {\indent}
+The wires feeding the VFD must be rated for at least 125 percent of
+the VFD's rated input current. The VFD is rated for 4.8A input, so the
+minimum required rating is 6.0A. The 18AWG conductors used are good for
+14A, which is above that minimum.
+
+\item Motor branch-circuit short-circuit and ground-fault protection - 430.52 {\newline} {\indent}
+Per Table 430.52, the maximum rating for branch-circuit short-circuit and
+ground-fault protective devices depends on the device type (such as 175
+percent for dual-element time-delay fuses or 250 percent for inverse-time
+circuit breakers) multiplied by the motor's full-load current of
