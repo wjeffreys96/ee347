@@ -1,0 +1,38 @@
+\newcommand{\stepimg}[1]{%
+	\par\smallskip
+	\begin{center}
+		\includegraphics[width=0.4\textwidth,height=5cm,keepaspectratio]{#1}%
+	\end{center}
+	\par\smallskip
+}
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.4]{Pictures/blackstartrecovery}
+\end{figure}
+
+\begin{itemize}
+	\item Black start status can be seen in the top indicator labeled NOT RUNNING or Running.
+	      This indicator turns green while running.
+	\item The state is indicated in the second indicator from the top and show the current
+	      step of the sequence.
+	\item Voltages at PCC, Feeder 2 and the bus can be read from the three digital readouts
+	      in a row in the middle of the display.
+	\item The blue button in the bottom left simulates a loss of service by opening the xfmr switchgear.
+	\item The green button in the bottom right starts the recovery sequence.
+	\item The buttons in the bottom middle are for navigating between normal operation and the
+	      black start recovery sequence.
+\end{itemize}
+
+\begin{enumerate}
+	\item Press the blue TEST LOS button to open the transformer switchgear and disconnect the substation from the intertie.
+	\item Press the green RECOVER button to start the recovery process. The PROCEDURE RUNNING indicator turns green.
+	\item Five seconds after pressing RECOVER, the transformer switchgear closes.
+	\item Five seconds after the transformer switchgear closes, the bus switchgear closes.
+	\item Five seconds after the bus switchgear closes, the feeder 1 switchgear closes.
+	\item Five seconds after the feeder 1 switchgear closes, the feeder 2 switchgear closes, completing the sequence.
+\end{enumerate}
+
+
+
+
+
